@@ -1,30 +1,30 @@
 # bbrun: scripts that call services as black boxes. https://bbrun.org
-# Written by dist/formula.sh of STRIMS-AB/bbrun for the release v1.2.0: do not edit.
+# Written by dist/formula.sh of STRIMS-AB/bbrun for the release v1.3.0: do not edit.
 class Bbrun < Formula
   desc "Scripting language for calling services: test scenarios and orchestration"
   homepage "https://bbrun.org"
-  version "1.2.0"
+  version "1.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.2.0/bbrun-1.2.0-macos-arm64.tar.gz"
-      sha256 "670dd7d3897616ddb66f7c2f8ea987de25a13f0465a7092fdd805c78ca38c150"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.3.0/bbrun-1.3.0-macos-arm64.tar.gz"
+      sha256 "e7cd455516fcd47122ccdfe157b3aed4e3612b8f2af1dd3c3acad83a040f52f5"
     end
     on_intel do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.2.0/bbrun-1.2.0-macos-x64.tar.gz"
-      sha256 "545c3e19846533a669c9cbff63e256aba8ebf2b121779ed2342021d9c586b313"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.3.0/bbrun-1.3.0-macos-x64.tar.gz"
+      sha256 "be5d5ef7e91395f6e9c01be7f61df8d92d68e79106c4d7a1bbb0cd8941dad1bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.2.0/bbrun-1.2.0-linux-arm64.tar.gz"
-      sha256 "64097ed3c90f4171e8d452fd18fe22735c7419f65d2df72cd7246aac557038c7"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.3.0/bbrun-1.3.0-linux-arm64.tar.gz"
+      sha256 "bcf03295da38419f7a93cd72f9d3d6ab9ff9b5f48a5deb836b7d38dffbef303b"
     end
     on_intel do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.2.0/bbrun-1.2.0-linux-x64.tar.gz"
-      sha256 "22b6af768607736be791bac9219be49030aab5233dae3f052e07ef56e0490726"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.3.0/bbrun-1.3.0-linux-x64.tar.gz"
+      sha256 "c1934ec3ea1cf74444e239ddd3b7db5a86f3d6bd3ce8ef090864dac0a31e39a0"
     end
   end
 
