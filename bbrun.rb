@@ -1,30 +1,30 @@
 # bbrun: scripts that call services as black boxes. https://bbrun.org
-# Written by dist/formula.sh of STRIMS-AB/bbrun for the release v1.5.0: do not edit.
+# Written by dist/formula.sh of STRIMS-AB/bbrun for the release v1.5.1: do not edit.
 class Bbrun < Formula
   desc "Scripting language for calling services: test scenarios and orchestration"
   homepage "https://bbrun.org"
-  version "1.5.0"
+  version "1.5.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.0/bbrun-1.5.0-macos-arm64.tar.gz"
-      sha256 "b558af7f3b03fba41fdb24d5ae4d925fa8e2afc8b288b97c8ddbd214018a8077"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.1/bbrun-1.5.1-macos-arm64.tar.gz"
+      sha256 "198106fdd8b5c1145170681f8b3cad7f1c620bba79f4d24d67fd48499c0d5cb8"
     end
     on_intel do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.0/bbrun-1.5.0-macos-x64.tar.gz"
-      sha256 "519582b85e8a52fd7c34b0b72f786e580fba590579e4677d47cbd7a31edc2c0b"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.1/bbrun-1.5.1-macos-x64.tar.gz"
+      sha256 "e44a7dc37040a5398ec36696efc5f267854223cd72e0259b5da19225384cdb3e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.0/bbrun-1.5.0-linux-arm64.tar.gz"
-      sha256 "f296deb7f858c7327f164dbd0f3d8e8a721cadd79ad80203d4d9593a7837e339"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.1/bbrun-1.5.1-linux-arm64.tar.gz"
+      sha256 "e6c2febaa08b10aff6ef10d691b321e53d6c5fd9996651e2b02e66d46fb66190"
     end
     on_intel do
-      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.0/bbrun-1.5.0-linux-x64.tar.gz"
-      sha256 "60c692c8b4fbc8c7b820248dbb59b77a0a5930329573c0973d52e4723b50c6df"
+      url "https://github.com/STRIMS-AB/bbrun/releases/download/v1.5.1/bbrun-1.5.1-linux-x64.tar.gz"
+      sha256 "6a5a05032ec32f50df64e6aa30894d08c2a46578f5a854fe0616ddf677dc3d82"
     end
   end
 
